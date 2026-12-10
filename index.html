@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Patricio Miranda — Desarrollador Fullstack &amp; Software</title>
+  <meta name="description" id="meta-description"
+  content="Portfolio de Patricio Exequiel Miranda, Técnico en Desarrollo Web y Desarrollador de Software en Buenos
+  Aires, Argentina." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido-principal" data-i18n="skipLink">Saltar al contenido principal</a>
+
+  <!-- Navbar estilo HeroUI (Glassmorphism + Active Section Pill + Lang Switch + Command Trigger) -->
+  <header class="navbar" id="top">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand" aria-label="Patricio Miranda — Inicio" data-i18n-aria="brandAria">
+        <span class="brand-avatar" aria-hidden="true">PM</span>
+        <span class="brand-text">
+          <span class="brand-name">Patricio Miranda</span>
+          <span class="brand-role" data-i18n="brandRole">Fullstack &amp; Software</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal" data-i18n-aria="navAria">
+        <a href="#proyectos" class="nav-link is-active" data-nav-section="proyectos"
+          data-i18n="navProjects">Proyectos</a>
+        <a href="#experiencia" class="nav-link" data-nav-section="experiencia" data-i18n="navExperience">Experiencia</a>
+        <a href="#stack" class="nav-link" data-nav-section="stack" data-i18n="navStack">Stack</a>
+        <a href="#contacto" class="nav-link" data-nav-section="contacto" data-i18n="navContact">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="cmd-trigger" id="cmd-open-btn" aria-label="Abrir paleta de comandos (Ctrl+K)"
+          data-i18n-aria="cmdOpenAria">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <span class="cmd-trigger-label" data-i18n="cmdTriggerLabel">Atajos</span>
+          <kbd class="kbd">Ctrl K</kbd>
+        </button>
+
+        <!-- Selector de idioma HeroUI Segmented Pill -->
+        <div class="lang-switch" role="group" aria-label="Selector de idioma" data-i18n-aria="langGroupAria">
+          <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambiar a modo claro" title="Cambiar tema">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="https://github.com/patricio97m" target="_blank" rel="noopener noreferrer"
+          class="btn btn-primary btn-sm">
+          <span>GitHub</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17L17 7M7 7h10v10"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Hero Showcase con grilla técnica sutil -->
+    <section class="hero section">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker" data-i18n="heroKicker">Buenos Aires, Argentina · Desarrollador de Software</p>
+
+          <h1 class="hero-title" data-i18n-html="heroTitleHtml">
+            Desarrollo aplicaciones web y backend, <span class="hero-title-muted">desde la base de datos hasta la
+              interfaz.</span>
+          </h1>
+
+          <p class="hero-description" data-i18n-html="heroDescHtml">
+            Soy <strong>Patricio Exequiel Miranda</strong>, Técnico en Desarrollo Web recibido en la UNLaM. Trabajo
+            tanto en frontend como en backend —principalmente con Python, Java, Node.js, React y Angular— participando
+            en todas las etapas del desarrollo.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#proyectos" class="btn btn-primary">
+              <span data-i18n="heroExploreBtn">Ver proyectos</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="cv/CV-PatricioMiranda-2026.pdf" download="CV-PatricioMiranda-2026.pdf" class="btn btn-flat"
+              data-cv-link>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span data-i18n="downloadCvPdf">Descargar CV (PDF)</span>
+            </a>
+            <a href="https://www.linkedin.com/in/patricio-mir97/" target="_blank" rel="noopener noreferrer"
+              class="btn btn-bordered">
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Bento Profile Card -->
+        <aside class="hero-bento" aria-label="Resumen profesional" data-i18n-aria="bentoAria">
+          <div class="card bento-card">
+            <div class="bento-header">
+              <div>
+                <p class="bento-eyebrow" data-i18n="bentoCurrentRole">Trabajo actual</p>
+                <p class="bento-title" data-i18n="bentoRoleTitle">Desarrollador de Software</p>
+              </div>
+              <span class="badge badge-primary" data-i18n="bentoPeriod">2024 – Hoy</span>
+            </div>
+            <p class="bento-sub" data-i18n="bentoSub">
+              Desarrollo de sistemas de rastreo y herramientas web/móviles con Python y Java.
+            </p>
+            <div class="bento-divider"></div>
+            <div class="bento-metrics">
+              <div class="metric">
+                <span class="metric-value">3+</span>
+                <span class="metric-label" data-i18n="metricYears">Años exp.</span>
+              </div>
+              <div class="metric">
+                <span class="metric-value">12+</span>
+                <span class="metric-label" data-i18n="metricRepos">Repos GitHub</span>
+              </div>
+              <div class="metric">
+                <span class="metric-value">UNLaM</span>
+                <span class="metric-label" data-i18n="metricDegree">Licenciatura</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-mini-row">
+            <div class="card mini-card">
+              <span class="mini-label" data-i18n="miniEduLabel">Educación</span>
+              <strong class="mini-value" data-i18n="miniEduValue">Tecnicatura Web · UNLaM</strong>
+              <span class="mini-meta">2021 – 2024</span>
+            </div>
+            <div class="card mini-card">
+              <span class="mini-label" data-i18n="miniInProgressLabel">En curso</span>
+              <strong class="mini-value" data-i18n="miniInProgressValue">Lic. Gestión Tech</strong>
+              <span class="mini-meta">SCRUM &amp; UML · 2026</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Proyectos Showcase -->
+    <section id="proyectos" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">GitHub Showcase</p>
+            <h2 class="section-title" data-i18n="projectsTitle">Proyectos</h2>
+            <p class="section-subtitle" data-i18n-html="projectsSubtitleHtml">
+              Repositorios públicos de <a href="https://github.com/patricio97m" target="_blank"
+                rel="noopener noreferrer" class="inline-link">@patricio97m</a>, entre proyectos personales, pruebas
+              técnicas y trabajos de la facultad.
+            </p>
+          </div>
+
+          <!-- HeroUI-style Tabs con contadores -->
+          <div class="filter-tabs" role="tablist" aria-label="Filtrar proyectos por categoría"
+            data-i18n-aria="filterAria">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-filter="all">
+              <span data-i18n="filterAll">Todos</span>
+              <span class="tab-count" data-count-for="all">8</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="backend">
+              <span data-i18n="filterBackend">Backend &amp; IA</span>
+              <span class="tab-count" data-count-for="backend">3</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="fullstack">
+              <span data-i18n="filterFullstack">Web &amp; Fullstack</span>
+              <span class="tab-count" data-count-for="fullstack">2</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="games">
+              <span data-i18n="filterGames">Juegos &amp; DB</span>
+              <span class="tab-count" data-count-for="games">3</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Caso de Estudio Destacado (renderizado desde app.js) -->
+        <div id="featured-project-slot"></div>
+
+        <!-- Grilla de Proyectos -->
+        <div class="projects-grid" id="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Experiencia y Educación -->
+    <section id="experiencia" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow" data-i18n="expEyebrow">Trayectoria</p>
+            <h2 class="section-title" data-i18n="expTitle">Experiencia &amp; Educación</h2>
+          </div>
+        </div>
+
+        <div class="timeline-grid">
+          <div class="timeline-column">
+            <h3 class="column-title" data-i18n="expWorkCol">Experiencia laboral</h3>
+            <div class="timeline-list">
+              <article class="card timeline-card">
+                <div class="timeline-top">
+                  <div>
+                    <h4 class="timeline-role" data-i18n="exp1Role">Desarrollador de Software</h4>
+                    <p class="timeline-org">UBI AVL</p>
+                  </div>
+                  <span class="badge badge-primary" data-i18n="exp1Date">dic 2024 – Presente</span>
+                </div>
+                <p class="timeline-desc" data-i18n="exp1Desc">
+                  Desarrollo integral en múltiples proyectos utilizando Python, Java y tecnologías web y móviles para
+                  crear aplicaciones de rastreo y soluciones de riesgo crediticio.
+                </p>
+                <div class="chip-row">
+                  <span class="chip-tag">Python</span>
+                  <span class="chip-tag">Java</span>
+                  <span class="chip-tag">Web &amp; Mobile</span>
+                </div>
+              </article>
+
+              <article class="card timeline-card">
+                <div class="timeline-top">
+                  <div>
+                    <h4 class="timeline-role" data-i18n="exp2Role">Desarrollador Fullstack</h4>
+                    <p class="timeline-org">Grava digital</p>
+                  </div>
+                  <span class="badge badge-neutral" data-i18n="exp2Date">mar 2024 – dic 2024</span>
+                </div>
+                <p class="timeline-desc" data-i18n="exp2Desc">
+                  Desarrollo de aplicaciones web eficientes y escalables con Node.js, React y Angular. Encargado del
+                  ciclo completo de desarrollo, desde la planificación hasta la implementación y mantenimiento.
+                </p>
+                <div class="chip-row">
+                  <span class="chip-tag">Node.js</span>
+                  <span class="chip-tag">React</span>
+                  <span class="chip-tag">Angular</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="timeline-column">
+            <h3 class="column-title" data-i18n="expEduCol">Formación académica</h3>
+            <div class="timeline-list">
+              <article class="card timeline-card">
+                <div class="timeline-top">
+                  <div>
+                    <h4 class="timeline-role" data-i18n="edu1Role">Licenciatura en Gestión de Tecnología</h4>
+                    <p class="timeline-org">Universidad Nacional de La Matanza</p>
+                  </div>
+                  <span class="badge badge-primary" data-i18n="edu1Date">abr 2026 – Actualidad</span>
+                </div>
+                <p class="timeline-desc" data-i18n="edu1Desc">
+                  Enfoque en metodologías ágiles (SCRUM) y modelado UML para la gestión y arquitectura de proyectos
+                  tecnológicos.
+                </p>
+                <div class="chip-row">
+                  <span class="chip-tag">SCRUM</span>
+                  <span class="chip-tag" data-i18n="edu1TagUml">Modelado UML</span>
+                </div>
+              </article>
+
+              <article class="card timeline-card">
+                <div class="timeline-top">
+                  <div>
+                    <h4 class="timeline-role" data-i18n="edu2Role">Tecnicatura en Desarrollo Web</h4>
+                    <p class="timeline-org">Universidad Nacional de La Matanza</p>
+                  </div>
+                  <span class="badge badge-neutral" data-i18n="edu2Date">abr 2021 – dic 2024</span>
+                </div>
+                <p class="timeline-desc" data-i18n="edu2Desc">
+                  Formación integral en desarrollo web fullstack, bases de datos, programación orientada a objetos e
+                  interfaces web. Además, formación técnica en electrónica y mantenimiento de hardware/software.
+                </p>
+                <div class="chip-row">
+                  <span class="chip-tag">Fullstack</span>
+                  <span class="chip-tag" data-i18n="edu2TagElec">Electrónica</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stack Técnico -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow" data-i18n="stackEyebrow">Habilidades Técnicas</p>
+            <h2 class="section-title" data-i18n="stackTitle">Stack &amp; Herramientas</h2>
+          </div>
+        </div>
+
+        <div class="stack-grid">
+          <article class="card stack-card">
+            <div class="stack-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+                <path d="M8 20h8M12 18v2"></path>
+              </svg>
+            </div>
+            <h3 class="stack-title">Front-End</h3>
+            <p class="stack-desc" data-i18n="stackFrontDesc">Interfaces reactivas, accesibles y orientadas a producto.
+            </p>
+            <div class="chip-row">
+              <span class="chip-tag">JavaScript</span>
+              <span class="chip-tag">TypeScript</span>
+              <span class="chip-tag">React.js</span>
+              <span class="chip-tag">Angular</span>
+              <span class="chip-tag">HTML5 &amp; CSS3</span>
+            </div>
+          </article>
+
+          <article class="card stack-card">
+            <div class="stack-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+              </svg>
+            </div>
+            <h3 class="stack-title" data-i18n="stackBackTitle">Back-End &amp; Datos</h3>
+            <p class="stack-desc" data-i18n="stackBackDesc">APIs REST, lógica de negocio, ML y persistencia SQL/NoSQL.
+            </p>
+            <div class="chip-row">
+              <span class="chip-tag">Node.js</span>
+              <span class="chip-tag">Python</span>
+              <span class="chip-tag">Django</span>
+              <span class="chip-tag">Java</span>
+              <span class="chip-tag">C# / .NET Core</span>
+              <span class="chip-tag">PHP</span>
+              <span class="chip-tag">MySQL</span>
+              <span class="chip-tag">MongoDB</span>
+            </div>
+          </article>
+
+          <article class="card stack-card">
+            <div class="stack-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
+                </path>
+              </svg>
+            </div>
+            <h3 class="stack-title" data-i18n="stackToolsTitle">Flujo &amp; Idiomas</h3>
+            <p class="stack-desc" data-i18n="stackToolsDesc">Colaboración ágil, control de versiones y comunicación
+              técnica.</p>
+            <div class="chip-row">
+              <span class="chip-tag">Git</span>
+              <span class="chip-tag">GitHub</span>
+              <span class="chip-tag">Trello</span>
+              <span class="chip-tag">SCRUM</span>
+              <span class="chip-tag">UML</span>
+              <span class="chip-tag" data-i18n="stackLangTag">Inglés (B1)</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section">
+      <div class="container">
+        <div class="card contact-card">
+          <div class="contact-copy">
+            <p class="section-eyebrow" data-i18n="contactEyebrow">Contacto</p>
+            <h2 class="section-title" data-i18n="contactTitle">¿Hablamos?</h2>
+            <p class="contact-desc" data-i18n="contactDesc">
+              Si estás buscando un desarrollador Fullstack o Backend para tu equipo, podés escribirme por mail,
+              descargar mi CV o contactarme por LinkedIn.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="email-box">
+              <span class="email-text" id="email-value">patricio.97m@gmail.com</span>
+              <button type="button" class="btn btn-flat btn-sm" id="copy-email-btn" data-i18n="copyEmailBtn">
+                Copiar email
+              </button>
+            </div>
+
+            <div class="contact-links">
+              <a href="mailto:patricio.97m@gmail.com" class="btn btn-primary" data-i18n="sendEmailBtn">Enviar
+                correo</a>
+              <a href="cv/CV-PatricioMiranda-2026.pdf" download="CV-PatricioMiranda-2026.pdf" class="btn btn-bordered"
+                data-cv-link data-i18n="downloadCvShort">
+                Descargar CV
+              </a>
+              <a href="https://www.linkedin.com/in/patricio-mir97/" target="_blank" rel="noopener noreferrer"
+                class="btn btn-bordered">
+                LinkedIn
+              </a>
+              <a href="tel:+5491132675137" class="btn btn-bordered">
+                (+54 9) 11-3267-5137
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        © <span id="current-year">2026</span> <span data-i18n="footerLocation">Patricio Exequiel Miranda · Buenos
+          Aires, Argentina.</span>
+      </p>
+      <div class="footer-links">
+        <a href="cv/CV-PatricioMiranda-2026.pdf" download="CV-PatricioMiranda-2026.pdf" data-cv-link>CV (PDF)</a>
+        <a href="https://github.com/patricio97m" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/patricio-mir97/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:patricio.97m@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de Detalle de Proyecto -->
+  <dialog class="modal" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal-surface">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-primary" id="modal-category">Categoría</span>
+          <h3 class="modal-title" id="modal-title">Nombre del proyecto</h3>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Cerrar detalle del proyecto"
+          data-i18n-aria="modalCloseAria">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-highlights" id="modal-highlights"></div>
+        <div class="modal-meta">
+          <div>
+            <span class="meta-label" data-i18n="modalLangLabel">Lenguaje principal</span>
+            <strong class="meta-value" id="modal-lang"></strong>
+          </div>
+          <div>
+            <span class="meta-label" data-i18n="modalTypeLabel">Arquitectura / Tipo</span>
+            <strong class="meta-value" id="modal-type"></strong>
+          </div>
+        </div>
+        <div class="chip-row" id="modal-tags"></div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-flat" id="modal-cancel" data-i18n="modalCancelBtn">Cerrar</button>
+        <a id="modal-repo-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <span data-i18n="modalRepoBtn">Ver repositorio en GitHub</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17L17 7M7 7h10v10"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Command Palette Modal (Ctrl+K / ⌘K) -->
+  <dialog class="modal cmd-modal" id="cmd-modal" aria-label="Paleta de comandos" data-i18n-aria="cmdModalAria">
+    <div class="cmd-surface">
+      <div class="cmd-search-bar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input type="text" id="cmd-input" class="cmd-input" placeholder="Buscar proyectos, secciones o acciones…"
+          data-i18n-placeholder="cmdPlaceholder" autocomplete="off" spellcheck="false" aria-label="Filtrar comandos"
+          data-i18n-aria="cmdInputAria" />
+        <kbd class="kbd">Esc</kbd>
+      </div>
+      <div class="cmd-list" id="cmd-list" role="listbox" aria-label="Resultados"></div>
+      <div class="cmd-footer">
+        <span><kbd class="kbd">↑</kbd> <kbd class="kbd">↓</kbd> <span data-i18n="cmdNavHint">navegar</span></span>
+        <span><kbd class="kbd">Enter</kbd> <span data-i18n="cmdRunHint">ejecutar</span></span>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Live region para feedback accesible -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" defer></script>
+</body>
+
+</html>
