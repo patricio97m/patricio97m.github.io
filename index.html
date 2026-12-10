@@ -5,8 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Patricio Miranda — Desarrollador Fullstack &amp; Software</title>
-  <meta name="description" id="meta-description"
-  content="Portfolio de Patricio Exequiel Miranda, Técnico en Desarrollo Web y Desarrollador de Software en Buenos
+  <meta name="description" id="meta-description" content="Portfolio de Patricio Exequiel Miranda, Técnico en Desarrollo Web y Desarrollador de Software en Buenos
   Aires, Argentina." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -19,7 +18,6 @@
 <body>
   <a class="skip-link" href="#contenido-principal" data-i18n="skipLink">Saltar al contenido principal</a>
 
-  <!-- Navbar estilo HeroUI (Glassmorphism + Active Section Pill + Lang Switch + Command Trigger) -->
   <header class="navbar" id="top">
     <div class="container navbar-inner">
       <a href="#top" class="brand" aria-label="Patricio Miranda — Inicio" data-i18n-aria="brandAria">
@@ -50,7 +48,6 @@
           <kbd class="kbd">Ctrl K</kbd>
         </button>
 
-        <!-- Selector de idioma HeroUI Segmented Pill -->
         <div class="lang-switch" role="group" aria-label="Selector de idioma" data-i18n-aria="langGroupAria">
           <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
@@ -83,7 +80,6 @@
   </header>
 
   <main id="contenido-principal">
-    <!-- Hero Showcase con grilla técnica sutil -->
     <section class="hero section">
       <div class="hero-grid-bg" aria-hidden="true"></div>
       <div class="container hero-grid">
@@ -126,7 +122,6 @@
           </div>
         </div>
 
-        <!-- Bento Profile Card -->
         <aside class="hero-bento" aria-label="Resumen profesional" data-i18n-aria="bentoAria">
           <div class="card bento-card">
             <div class="bento-header">
@@ -186,7 +181,6 @@
             </p>
           </div>
 
-          <!-- HeroUI-style Tabs con contadores -->
           <div class="filter-tabs" role="tablist" aria-label="Filtrar proyectos por categoría"
             data-i18n-aria="filterAria">
             <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-filter="all">
@@ -208,7 +202,6 @@
           </div>
         </div>
 
-        <!-- Caso de Estudio Destacado (renderizado desde app.js) -->
         <div id="featured-project-slot"></div>
 
         <!-- Grilla de Proyectos -->
@@ -216,7 +209,7 @@
       </div>
     </section>
 
-    <!-- Experiencia y Educación -->
+    <!-- Experiencia y Educacion -->
     <section id="experiencia" class="section">
       <div class="container">
         <div class="section-header">
@@ -314,7 +307,7 @@
       </div>
     </section>
 
-    <!-- Stack Técnico -->
+    <!-- Stack Tecnico -->
     <section id="stack" class="section">
       <div class="container">
         <div class="section-header">
@@ -497,7 +490,6 @@
     </div>
   </dialog>
 
-  <!-- Command Palette Modal (Ctrl+K / ⌘K) -->
   <dialog class="modal cmd-modal" id="cmd-modal" aria-label="Paleta de comandos" data-i18n-aria="cmdModalAria">
     <div class="cmd-surface">
       <div class="cmd-search-bar">
@@ -519,7 +511,6 @@
     </div>
   </dialog>
 
-  <!-- Live region para feedback accesible -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="app.js" defer></script>

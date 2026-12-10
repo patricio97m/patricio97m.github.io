@@ -13,7 +13,7 @@ const I18N = {
   es: {
     pageTitle: "Patricio Miranda — Desarrollador Fullstack & Software",
     metaDescription:
-    "Portfolio de Patricio Exequiel Miranda, Técnico en Desarrollo Web y Desarrollador de Software en Buenos Aires, Argentina.",
+      "Portfolio de Patricio Exequiel Miranda, Técnico en Desarrollo Web y Desarrollador de Software en Buenos Aires, Argentina.",
     skipLink: "Saltar al contenido principal",
     brandAria: "Patricio Miranda — Inicio",
     brandRole: "Fullstack & Software",
@@ -29,9 +29,9 @@ const I18N = {
     themeToDark: "Cambiar a modo oscuro",
     heroKicker: "Buenos Aires, Argentina · Desarrollador de Software",
     heroTitleHtml:
-    'Desarrollo aplicaciones web y backend, <span class="hero-title-muted">desde la base de datos hasta la interfaz.</span>',
+      'Desarrollo aplicaciones web y backend, <span class="hero-title-muted">desde la base de datos hasta la interfaz.</span>',
     heroDescHtml:
-    "Soy <strong>Patricio Exequiel Miranda</strong>, Técnico en Desarrollo Web recibido en la UNLaM. Trabajo tanto en frontend como en backend —principalmente con Python, Java, Node.js, React y Angular— participando en todas las etapas del desarrollo.",
+      "Soy <strong>Patricio Exequiel Miranda</strong>, Técnico en Desarrollo Web recibido en la UNLaM. Trabajo tanto en frontend como en backend —principalmente con Python, Java, Node.js, React y Angular— participando en todas las etapas del desarrollo.",
     heroExploreBtn: "Ver proyectos",
     downloadCvPdf: "Descargar CV (PDF)",
     downloadCvShort: "Descargar CV",
@@ -40,7 +40,7 @@ const I18N = {
     bentoRoleTitle: "Desarrollador de Software",
     bentoPeriod: "2024 – Hoy",
     bentoSub:
-    "Desarrollo de sistemas de rastreo y herramientas web/móviles con Python y Java.",
+      "Desarrollo de sistemas de rastreo y herramientas web/móviles con Python y Java.",
     metricYears: "Años exp.",
     metricRepos: "Repos en GitHub",
     metricDegree: "Licenciatura",
@@ -50,7 +50,7 @@ const I18N = {
     miniInProgressValue: "Lic. en Gestión de Tecnología",
     projectsTitle: "Proyectos",
     projectsSubtitleHtml:
-    'Repositorios públicos de <a href="https://github.com/patricio97m" target="_blank" rel="noopener noreferrer" class="inline-link">@patricio97m</a>, entre proyectos personales, pruebas técnicas y trabajos de la facultad.',
+      'Repositorios públicos de <a href="https://github.com/patricio97m" target="_blank" rel="noopener noreferrer" class="inline-link">@patricio97m</a>, entre proyectos personales, pruebas técnicas y trabajos de la facultad.',
     filterAria: "Filtrar proyectos por categoría",
     filterAll: "Todos",
     filterBackend: "Backend & IA",
@@ -71,21 +71,21 @@ const I18N = {
     exp1Role: "Desarrollador de Software",
     exp1Date: "dic 2024 – Presente",
     exp1Desc:
-    "Trabajo en varios proyectos desarrollando aplicaciones de rastreo vehicular y herramientas de riesgo crediticio con Python, Java y tecnologías web y móviles.",
+      "Trabajo en varios proyectos desarrollando aplicaciones de rastreo vehicular y herramientas de riesgo crediticio con Python, Java y tecnologías web y móviles.",
     exp2Role: "Desarrollador Fullstack",
     exp2Date: "mar 2024 – dic 2024",
     exp2Desc:
-    "Desarrollé y mantuve aplicaciones web con Node.js, React y Angular. Participé en todo el proceso: relevamiento, armado de APIs, pantallas y puesta en producción.",
+      "Desarrollé y mantuve aplicaciones web con Node.js, React y Angular. Participé en todo el proceso: relevamiento, armado de APIs, pantallas y puesta en producción.",
     expEduCol: "Formación académica",
     edu1Role: "Licenciatura en Gestión de Tecnología",
     edu1Date: "abr 2026 – Actualidad",
     edu1Desc:
-    "Cursando materias de gestión de proyectos tecnológicos, metodologías ágiles (SCRUM) y modelado de sistemas con UML.",
+      "Cursando materias de gestión de proyectos tecnológicos, metodologías ágiles (SCRUM) y modelado de sistemas con UML.",
     edu1TagUml: "Modelado UML",
     edu2Role: "Tecnicatura en Desarrollo Web",
     edu2Date: "abr 2021 – dic 2024",
     edu2Desc:
-    "Carrera enfocada en programación web fullstack, bases de datos relacionales y POO. Además cuento con base técnica en electrónica y experiencia en mantenimiento de PC y software.",
+      "Carrera enfocada en programación web fullstack, bases de datos relacionales y POO. Además cuento con base técnica en electrónica y experiencia en mantenimiento de PC y software.",
     edu2TagElec: "Electrónica",
     stackEyebrow: "Tecnologías",
     stackTitle: "Stack y herramientas",
@@ -98,7 +98,7 @@ const I18N = {
     contactEyebrow: "Contacto",
     contactTitle: "¿Hablamos?",
     contactDesc:
-    "Si estás buscando un desarrollador Fullstack o Backend para tu equipo, podés escribirme por mail, descargar mi CV o contactarme por LinkedIn.",
+      "Si estás buscando un desarrollador Fullstack o Backend para tu equipo, podés escribirme por mail, descargar mi CV o contactarme por LinkedIn.",
     copyEmailBtn: "Copiar mail",
     sendEmailBtn: "Enviar mail",
     footerLocation:
@@ -139,7 +139,7 @@ const I18N = {
   en: {
     pageTitle: "Patricio Miranda — Fullstack & Software Developer",
     metaDescription:
-    "Portfolio of Patricio Exequiel Miranda, Web Development graduate and Software Developer based in Buenos Aires, Argentina.",
+      "Portfolio of Patricio Exequiel Miranda, Web Development graduate and Software Developer based in Buenos Aires, Argentina.",
     skipLink: "Skip to main content",
     brandAria: "Patricio Miranda — Home",
     brandRole: "Fullstack & Software",
@@ -155,9 +155,9 @@ const I18N = {
     themeToDark: "Switch to dark mode",
     heroKicker: "Buenos Aires, Argentina · Software Developer",
     heroTitleHtml:
-    'I build web applications and backends, <span class="hero-title-muted">from database design to the UI.</span>',
+      'I build web applications and backends, <span class="hero-title-muted">from database design to the UI.</span>',
     heroDescHtml:
-    "I'm <strong>Patricio Exequiel Miranda</strong>, a Web Development graduate from UNLaM. I work across both frontend and backend —mostly with Python, Java, Node.js, React, and Angular— taking features from initial design to production.",
+      "I'm <strong>Patricio Exequiel Miranda</strong>, a Web Development graduate from UNLaM. I work across both frontend and backend —mostly with Python, Java, Node.js, React, and Angular— taking features from initial design to production.",
     heroExploreBtn: "View projects",
     downloadCvPdf: "Download CV (PDF)",
     downloadCvShort: "Download CV",
@@ -166,7 +166,7 @@ const I18N = {
     bentoRoleTitle: "Software Developer",
     bentoPeriod: "2024 – Present",
     bentoSub:
-    "Building tracking systems and web/mobile tools with Python and Java.",
+      "Building tracking systems and web/mobile tools with Python and Java.",
     metricYears: "Years exp.",
     metricRepos: "GitHub repos",
     metricDegree: "B.S. student",
@@ -176,7 +176,7 @@ const I18N = {
     miniInProgressValue: "B.S. in Tech Management",
     projectsTitle: "Projects",
     projectsSubtitleHtml:
-    'Public repositories from <a href="https://github.com/patricio97m" target="_blank" rel="noopener noreferrer" class="inline-link">@patricio97m</a>, including personal projects, technical tests, and university coursework.',
+      'Public repositories from <a href="https://github.com/patricio97m" target="_blank" rel="noopener noreferrer" class="inline-link">@patricio97m</a>, including personal projects, technical tests, and university coursework.',
     filterAria: "Filter projects by category",
     filterAll: "All",
     filterBackend: "Backend & AI",
@@ -197,21 +197,21 @@ const I18N = {
     exp1Role: "Software Developer",
     exp1Date: "Dec 2024 – Present",
     exp1Desc:
-    "Working across several projects building vehicle tracking applications and credit risk tools with Python, Java, and web/mobile technologies.",
+      "Working across several projects building vehicle tracking applications and credit risk tools with Python, Java, and web/mobile technologies.",
     exp2Role: "Fullstack Developer",
     exp2Date: "Mar 2024 – Dec 2024",
     exp2Desc:
-    "Built and maintained web applications with Node.js, React, and Angular. Involved across the full cycle: requirements, API endpoints, frontend screens, and deployment.",
+      "Built and maintained web applications with Node.js, React, and Angular. Involved across the full cycle: requirements, API endpoints, frontend screens, and deployment.",
     expEduCol: "Education",
     edu1Role: "Bachelor's Degree in Technology Management",
     edu1Date: "Apr 2026 – Present",
     edu1Desc:
-    "Coursework focused on technology project management, agile workflows (SCRUM), and system modeling with UML.",
+      "Coursework focused on technology project management, agile workflows (SCRUM), and system modeling with UML.",
     edu1TagUml: "UML Modeling",
     edu2Role: "Web Development Technician",
     edu2Date: "Apr 2021 – Dec 2024",
     edu2Desc:
-    "Focused on fullstack web development, relational databases, and OOP. I also have a technical background in electronics and hands-on experience maintaining PC hardware and software.",
+      "Focused on fullstack web development, relational databases, and OOP. I also have a technical background in electronics and hands-on experience maintaining PC hardware and software.",
     edu2TagElec: "Electronics",
     stackEyebrow: "Technologies",
     stackTitle: "Stack & Tools",
@@ -224,7 +224,7 @@ const I18N = {
     contactEyebrow: "Contact",
     contactTitle: "Get in touch",
     contactDesc:
-    "If you're looking for a Fullstack or Backend developer for your team, feel free to send me an email, download my CV, or connect on LinkedIn.",
+      "If you're looking for a Fullstack or Backend developer for your team, feel free to send me an email, download my CV, or connect on LinkedIn.",
     copyEmailBtn: "Copy email",
     sendEmailBtn: "Send email",
     footerLocation:
@@ -277,7 +277,7 @@ const PROJECTS = [
       categoryLabel: "Backend & IA",
       type: "API REST en Python + LightGBM",
       description:
-      "API REST en Python que ayuda a estudiantes universitarios a armar sus horarios del cuatrimestre sin superponer materias, usando un modelo LightGBM.",
+        "API REST en Python que ayuda a estudiantes universitarios a armar sus horarios del cuatrimestre sin superponer materias, usando un modelo LightGBM.",
       caseStudy: {
         problem: "Ahorra el trabajo manual de cruzar comisiones, horarios y correlativas antes de anotarse.",
         solution: "Evalúa las combinaciones posibles con LightGBM y ordena las opciones de cursada más equilibradas.",
@@ -290,7 +290,7 @@ const PROJECTS = [
       categoryLabel: "Backend & AI",
       type: "Python REST API + LightGBM",
       description:
-      "Python REST API that helps university students build conflict-free semester schedules using a LightGBM ranking model.",
+        "Python REST API that helps university students build conflict-free semester schedules using a LightGBM ranking model.",
       caseStudy: {
         problem: "Eliminates the manual work of cross-checking course sections, hours, and prerequisites before enrollment.",
         solution: "Scores valid schedule combinations with LightGBM and ranks the most balanced options.",
@@ -310,7 +310,7 @@ const PROJECTS = [
       categoryLabel: "Web & Fullstack",
       type: "E-commerce en TypeScript",
       description:
-      "Tienda online de instrumentos musicales hecha en TypeScript. Incluye catálogo con filtros por categoría, detalle de cada producto y carrito de compras.",
+        "Tienda online de instrumentos musicales hecha en TypeScript. Incluye catálogo con filtros por categoría, detalle de cada producto y carrito de compras.",
       caseStudy: {
         problem: "Resolver el recorrido clásico de una tienda de instrumentos: buscar, filtrar y armar el pedido.",
         solution: "Filtros rápidos en cliente y carrito que conserva los productos agregados.",
@@ -323,7 +323,7 @@ const PROJECTS = [
       categoryLabel: "Web & Fullstack",
       type: "TypeScript E-Commerce",
       description:
-      "Online musical instrument store built with TypeScript. Includes a category-filtered catalog, product detail views, and a shopping cart.",
+        "Online musical instrument store built with TypeScript. Includes a category-filtered catalog, product detail views, and a shopping cart.",
       caseStudy: {
         problem: "Covers the core shopping flow of an instrument store: browsing, filtering, and building an order.",
         solution: "Client-side filtering and a persistent shopping cart.",
@@ -343,7 +343,7 @@ const PROJECTS = [
       categoryLabel: "Backend & IA",
       type: "Aplicación Web en C# / .NET",
       description:
-      "Aplicación principal del proyecto Asistente Facultativo escrita en C#. Gestiona las materias aprobadas, las correlativas y las recomendaciones para el alumno.",
+        "Aplicación principal del proyecto Asistente Facultativo escrita en C#. Gestiona las materias aprobadas, las correlativas y las recomendaciones para el alumno.",
       tags: ["C#", ".NET Core", "IA", "Backend"],
     },
     en: {
@@ -351,7 +351,7 @@ const PROJECTS = [
       categoryLabel: "Backend & AI",
       type: "C# / .NET Web Application",
       description:
-      "Core C# application for the Academic Assistant project. Tracks completed courses, prerequisites, and personalized enrollment suggestions.",
+        "Core C# application for the Academic Assistant project. Tracks completed courses, prerequisites, and personalized enrollment suggestions.",
       tags: ["C#", ".NET Core", "AI", "Backend"],
     },
   },
@@ -366,7 +366,7 @@ const PROJECTS = [
       categoryLabel: "Backend & IA",
       type: "Prueba Técnica Backend",
       description:
-      "Backend que armé para una prueba técnica. Expone un ABM completo conectado a MongoDB con validación de datos y manejo de errores.",
+        "Backend que armé para una prueba técnica. Expone un ABM completo conectado a MongoDB con validación de datos y manejo de errores.",
       tags: ["Node.js", "JavaScript", "MongoDB", "REST API"],
     },
     en: {
@@ -374,7 +374,7 @@ const PROJECTS = [
       categoryLabel: "Backend & AI",
       type: "Backend Technical Assessment",
       description:
-      "Backend built for a technical assessment. Exposes CRUD endpoints backed by MongoDB with request validation and error handling.",
+        "Backend built for a technical assessment. Exposes CRUD endpoints backed by MongoDB with request validation and error handling.",
       tags: ["Node.js", "JavaScript", "MongoDB", "REST API"],
     },
   },
@@ -389,7 +389,7 @@ const PROJECTS = [
       categoryLabel: "Juegos & SQL",
       type: "Juego Web en Java",
       description:
-      "Versión web en Java del truco argentino. Tiene programadas las reglas del mazo, el orden de las jugadas, los cantos de envido y truco, y el tanteador.",
+        "Versión web en Java del truco argentino. Tiene programadas las reglas del mazo, el orden de las jugadas, los cantos de envido y truco, y el tanteador.",
       tags: ["Java", "POO", "Lógica de juego", "Web"],
     },
     en: {
@@ -397,7 +397,7 @@ const PROJECTS = [
       categoryLabel: "Games & SQL",
       type: "Java Web Game",
       description:
-      "Web version of the Argentine card game Truco written in Java, implementing deck rules, turn order, Envido/Truco bids, and scoring.",
+        "Web version of the Argentine card game Truco written in Java, implementing deck rules, turn order, Envido/Truco bids, and scoring.",
       tags: ["Java", "OOP", "Game Logic", "Web"],
     },
   },
@@ -412,7 +412,7 @@ const PROJECTS = [
       categoryLabel: "Juegos & SQL",
       type: "Juego de preguntas en JS",
       description:
-      "Juego web de preguntas y respuestas hecho en JavaScript puro, dividido por categorías y con suma de puntos por racha.",
+        "Juego web de preguntas y respuestas hecho en JavaScript puro, dividido por categorías y con suma de puntos por racha.",
       tags: ["JavaScript", "DOM", "Juego Web"],
     },
     en: {
@@ -420,7 +420,7 @@ const PROJECTS = [
       categoryLabel: "Games & SQL",
       type: "Vanilla JS Trivia Game",
       description:
-      "Browser trivia game written in plain JavaScript, featuring topic categories and streak-based scoring.",
+        "Browser trivia game written in plain JavaScript, featuring topic categories and streak-based scoring.",
       tags: ["JavaScript", "DOM", "Web Game"],
     },
   },
@@ -435,7 +435,7 @@ const PROJECTS = [
       categoryLabel: "Web & Fullstack",
       type: "Proyecto académico PHP + MySQL",
       description:
-      "Trabajo práctico de la facultad hecho en PHP y MySQL que permite cargar, editar, eliminar y buscar Pokémon por nombre o tipo.",
+        "Trabajo práctico de la facultad hecho en PHP y MySQL que permite cargar, editar, eliminar y buscar Pokémon por nombre o tipo.",
       tags: ["PHP", "MySQL", "ABM / CRUD", "UNLaM"],
     },
     en: {
@@ -443,7 +443,7 @@ const PROJECTS = [
       categoryLabel: "Web & Fullstack",
       type: "University Project · PHP + MySQL",
       description:
-      "University coursework built with PHP and MySQL to add, edit, delete, and search Pokémon entries by name or type.",
+        "University coursework built with PHP and MySQL to add, edit, delete, and search Pokémon entries by name or type.",
       tags: ["PHP", "MySQL", "CRUD", "UNLaM"],
     },
   },
@@ -458,7 +458,7 @@ const PROJECTS = [
       categoryLabel: "Juegos & SQL",
       type: "Diseño de Base de Datos SQL",
       description:
-      "Modelo relacional y scripts SQL pensados para una plataforma de música: usuarios, artistas, álbumes, playlists e historial de reproducción.",
+        "Modelo relacional y scripts SQL pensados para una plataforma de música: usuarios, artistas, álbumes, playlists e historial de reproducción.",
       tags: ["SQL", "Modelo Relacional", "Consultas"],
     },
     en: {
@@ -466,13 +466,12 @@ const PROJECTS = [
       categoryLabel: "Games & SQL",
       type: "SQL Database Design",
       description:
-      "Relational schema and SQL scripts modeled after a music streaming app: users, artists, albums, playlists, and listening history.",
+        "Relational schema and SQL scripts modeled after a music streaming app: users, artists, albums, playlists, and listening history.",
       tags: ["SQL", "Relational Schema", "Queries"],
     },
   },
 ];
 
-/* DOM Elements */
 const featuredSlot = document.getElementById("featured-project-slot");
 const projectsGrid = document.getElementById("projects-grid");
 const filterButtons = document.querySelectorAll(".tab-btn");
@@ -482,8 +481,6 @@ const cvLinks = document.querySelectorAll("[data-cv-link]");
 const themeToggleBtn = document.getElementById("theme-toggle");
 const copyEmailBtn = document.getElementById("copy-email-btn");
 const toastEl = document.getElementById("toast");
-
-/* Project Modal Elements */
 const modal = document.getElementById("project-modal");
 const modalTitle = document.getElementById("modal-title");
 const modalCategory = document.getElementById("modal-category");
@@ -495,8 +492,6 @@ const modalTags = document.getElementById("modal-tags");
 const modalRepoLink = document.getElementById("modal-repo-link");
 const modalCloseBtn = document.getElementById("modal-close");
 const modalCancelBtn = document.getElementById("modal-cancel");
-
-/* Command Palette Elements */
 const cmdModal = document.getElementById("cmd-modal");
 const cmdOpenBtn = document.getElementById("cmd-open-btn");
 const cmdInput = document.getElementById("cmd-input");
@@ -527,7 +522,6 @@ function showToast(message) {
   }, 2600);
 }
 
-/* Update Filter Counts Dynamically */
 function updateFilterCounts() {
   const counts = {
     all: PROJECTS.length,
@@ -703,9 +697,6 @@ function openProjectModal(projectId) {
   modal.showModal();
 }
 
-/* ==========================================================================
-   Language Switching (ES / EN) + Dynamic CV File Assignment
-   ========================================================================== */
 function updateThemeAriaLabel() {
   const isDark = document.documentElement.classList.contains("dark");
   themeToggleBtn.setAttribute(
@@ -719,26 +710,22 @@ function applyLanguage(lang) {
   localStorage.setItem("portfolio-lang", currentLang);
   document.documentElement.lang = currentLang;
 
-  /* Document Title & Meta Description */
   document.title = t("pageTitle");
   const metaDesc = document.getElementById("meta-description");
   if (metaDesc) metaDesc.setAttribute("content", t("metaDescription"));
 
-  /* Update Segmented Language Buttons */
   langButtons.forEach((btn) => {
     const active = btn.dataset.lang === currentLang;
     btn.classList.toggle("is-active", active);
     btn.setAttribute("aria-pressed", active ? "true" : "false");
   });
 
-  /* Swap CV File Links (Spanish vs English PDF) */
   const cvEntry = CV_FILES[currentLang];
   cvLinks.forEach((link) => {
     link.setAttribute("href", cvEntry.path);
     link.setAttribute("download", cvEntry.filename);
   });
 
-  /* Translate Static DOM Nodes */
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
     if (key) el.textContent = t(key);
@@ -779,7 +766,6 @@ langButtons.forEach((btn) => {
   });
 });
 
-/* Filter Tabs Events */
 filterButtons.forEach((btn) => {
   btn.addEventListener("click", () => {
     filterButtons.forEach((b) => {
@@ -792,21 +778,18 @@ filterButtons.forEach((btn) => {
   });
 });
 
-/* Click Delegation for Project Detail Buttons */
 document.addEventListener("click", (event) => {
   const detailBtn = event.target.closest("[data-project-id]");
   if (!detailBtn) return;
   openProjectModal(detailBtn.dataset.projectId);
 });
 
-/* Project Modal Close */
 modalCloseBtn.addEventListener("click", () => modal.close());
 modalCancelBtn.addEventListener("click", () => modal.close());
 modal.addEventListener("click", (event) => {
   if (event.target === modal) modal.close();
 });
 
-/* Theme Toggle */
 function applyTheme(theme) {
   const root = document.documentElement;
   root.classList.remove("dark", "light");
@@ -827,7 +810,6 @@ function toggleTheme() {
 
 themeToggleBtn.addEventListener("click", toggleTheme);
 
-/* Copy Email Helper */
 async function copyEmailToClipboard() {
   const email = "patricio.97m@gmail.com";
   try {
@@ -840,9 +822,6 @@ async function copyEmailToClipboard() {
 
 copyEmailBtn.addEventListener("click", copyEmailToClipboard);
 
-/* ==========================================================================
-   Navbar ScrollSpy (IntersectionObserver)
-   ========================================================================== */
 const observedSections = ["proyectos", "experiencia", "stack", "contacto"]
   .map((id) => document.getElementById(id))
   .filter(Boolean);
@@ -868,9 +847,6 @@ if ("IntersectionObserver" in window && observedSections.length > 0) {
   observedSections.forEach((sec) => sectionObserver.observe(sec));
 }
 
-/* ==========================================================================
-   Command Palette (Ctrl+K / ⌘K)
-   ========================================================================== */
 function getCommandActions() {
   const activeCv = CV_FILES[currentLang];
 
@@ -1068,7 +1044,6 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
-/* Initial Boot */
 document.getElementById("current-year").textContent = new Date().getFullYear();
 updateFilterCounts();
 applyLanguage(currentLang);
