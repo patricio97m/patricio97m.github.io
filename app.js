@@ -13,7 +13,7 @@ const I18N = {
   es: {
     pageTitle: "Patricio Miranda — Desarrollador Fullstack & Software",
     metaDescription:
-      "Portfolio de Patricio Exequiel Miranda, Técnico en Desarrollo Web y Desarrollador de Software en Buenos Aires, Argentina.",
+      "Portfolio de Patricio Miranda, Técnico en Desarrollo Web y Desarrollador de Software en Buenos Aires, Argentina.",
     skipLink: "Saltar al contenido principal",
     brandAria: "Patricio Miranda — Inicio",
     brandRole: "Fullstack & Software",
@@ -31,7 +31,7 @@ const I18N = {
     heroTitleHtml:
       'Desarrollo aplicaciones web y backend, <span class="hero-title-muted">desde la base de datos hasta la interfaz.</span>',
     heroDescHtml:
-      "Soy <strong>Patricio Exequiel Miranda</strong>, Técnico en Desarrollo Web recibido en la UNLaM. Trabajo tanto en frontend como en backend —principalmente con Python, Java, Node.js, React y Angular— participando en todas las etapas del desarrollo.",
+      "Soy <strong>Patricio Miranda</strong>, Técnico en Desarrollo Web recibido en la UNLaM. Trabajo tanto en frontend como en backend —principalmente con Python, Java, Node.js, React y Angular— participando en todas las etapas del desarrollo.",
     heroExploreBtn: "Ver proyectos",
     downloadCvPdf: "Descargar CV (PDF)",
     downloadCvShort: "Descargar CV",
@@ -102,7 +102,7 @@ const I18N = {
     copyEmailBtn: "Copiar mail",
     sendEmailBtn: "Enviar mail",
     footerLocation:
-      "Patricio Exequiel Miranda · Buenos Aires, Argentina.",
+      "Patricio Miranda · Buenos Aires, Argentina.",
     modalCloseAria: "Cerrar detalle del proyecto",
     modalLangLabel: "Lenguaje principal",
     modalTypeLabel: "Tipo de proyecto",
@@ -139,7 +139,7 @@ const I18N = {
   en: {
     pageTitle: "Patricio Miranda — Fullstack & Software Developer",
     metaDescription:
-      "Portfolio of Patricio Exequiel Miranda, Web Development graduate and Software Developer based in Buenos Aires, Argentina.",
+      "Portfolio of Patricio Miranda, Web Development graduate and Software Developer based in Buenos Aires, Argentina.",
     skipLink: "Skip to main content",
     brandAria: "Patricio Miranda — Home",
     brandRole: "Fullstack & Software",
@@ -157,7 +157,7 @@ const I18N = {
     heroTitleHtml:
       'I build web applications and backends, <span class="hero-title-muted">from database design to the UI.</span>',
     heroDescHtml:
-      "I'm <strong>Patricio Exequiel Miranda</strong>, a Web Development graduate from UNLaM. I work across both frontend and backend —mostly with Python, Java, Node.js, React, and Angular— taking features from initial design to production.",
+      "I'm <strong>Patricio Miranda</strong>, a Web Development graduate from UNLaM. I work across both frontend and backend —mostly with Python, Java, Node.js, React, and Angular— taking features from initial design to production.",
     heroExploreBtn: "View projects",
     downloadCvPdf: "Download CV (PDF)",
     downloadCvShort: "Download CV",
@@ -228,7 +228,7 @@ const I18N = {
     copyEmailBtn: "Copy email",
     sendEmailBtn: "Send email",
     footerLocation:
-      "Patricio Exequiel Miranda · Buenos Aires, Argentina.",
+      "Patricio Miranda · Buenos Aires, Argentina.",
     modalCloseAria: "Close project details",
     modalLangLabel: "Main language",
     modalTypeLabel: "Project type",
